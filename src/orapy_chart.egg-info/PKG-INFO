@@ -1,0 +1,22 @@
+Metadata-Version: 2.4
+Name: orapy_chart
+Version: 0.1.0
+Summary: Chart utilities for Oracle AWR/ASH visualization
+Author: Orasas
+Project-URL: Homepage, https://github.com/osas-vn/ora-chart.git
+Project-URL: Repository, https://github.com/osas-vn/ora-chart.git
+Project-URL: Issues, https://github.com/osas-vn/ora-chart/issues
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: pandas>=2.2.3
+Requires-Dist: flask>=3.1.0
+Requires-Dist: pydantic>=1.8.0
+Requires-Dist: snapshot-selenium
+Provides-Extra: dev
+Requires-Dist: pytest>=6.0; extra == "dev"
+Requires-Dist: black>=21.0.0; extra == "dev"
+Requires-Dist: isort>=5.0.0; extra == "dev"
+Requires-Dist: flake8>=3.8.0; extra == "dev"
+
+# ora-chart
+Chart component  uses in orapy
